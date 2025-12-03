@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "titulo": "Elden Ring DLC",
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/8/8d/Elden_Ring_DLC.jpg",
+    "precio": 39990,
+    "fechaLanzamiento": "2026-03-20"
+  },
+  {
+    "id": 2,
+    "titulo": "GTA VI",
+    "imagen": "https://upload.wikimedia.org/wikipedia/en/a/a5/GTA6.jpg",
+    "precio": 69990,
+    "fechaLanzamiento": "2026-09-12"
+  }
+]
